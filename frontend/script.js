@@ -131,7 +131,7 @@ async function fetchWeather(city) {
         const data = await res.json();
         
         if (res.ok) {
-            document.getElementById('displayCity').innerText = `Saad Shaikh • ${data.city}`;
+            document.getElementById('displayCity').innerText = `Junaid Ahmed • ${data.city}`;
             document.getElementById('mainTemp').innerText = `${data.temp}°C`;
             document.getElementById('weatherCondition').innerText = data.condition;
             document.getElementById('windVal').innerText = `${data.windSpeed} m/s`;
